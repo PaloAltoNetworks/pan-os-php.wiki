@@ -1,0 +1,36 @@
+### reduce duplicate Address objects
+Palo Alto Networks Panorama or FW config can grow big.
+To easily check and reduce duplicate address objects with e.g. same value, use this UTIL:
+
+
+`pan-os-php type=address-merger in=inputconfig.xml out=mergedconfig.xml dupalgorithm=sameaddress location=any allowmergingwithupperlevel | tee logfile.txt`
+
+`pan-os-php type=address-merger help`
+ - DupAlgorithm=SameAddress | Identical | WhereUsed
+     Specifies how to detect duplicates:
+    - SameAddress: objects with same Network-Value will be replaced by the one picked (default)
+    - Identical: objects with same network-value and same name will be replaced by the one picked
+    - WhereUsed: objects used exactly in the same location will be merged into 1 single object and all ports covered by these objects will be aggregated
+
+
+### argument description:
+- location=any
+   - take each DeviceGroup (Panorama) / VirtualSystem (Firewall) and check if there are duplicate Address objects available, based on the picked "DupAlgorithm"
+
+- allowmergingwithupperlevel
+   - this argument allows the script to check the full DeviceGroup-Hierarchy UP and Down (parentDGs and childDGs) if there are Address Objects available, which can be merged based on the picked "DupAlgorithm"
+
+- | tee logfile.txt
+   - very helpful if detailed log information must be stored about what the script changed
+
+
+### if more validation on the Rule part is needed:
+- run the following command before "address-merger"
+
+`pan-os-php type=rule in= inputconfig.xml ruletype=security 'actions=exporttoexcel:file_orig.html,resolveaddresssummary|resolveservicesummary' location=any`
+
+- and run it after the above **pan-os-php type=address-merger** script run
+
+`pan-os-php type=rule in=mergedconfig.xml ruletype=security 'actions=exporttoexcel:file_merged.html,resolveaddresssummary|resolveservicesummary' location=any`
+
+the both created files: file_orig.html and file_merged.html contains details information for each security rule about destination and source resolution to the IP-Address behind Address and Adress-Group Objects
