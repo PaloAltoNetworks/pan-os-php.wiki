@@ -13,7 +13,7 @@ https://github.com/PaloAltoNetworks/pan-os-php/blob/main/Install_PAN-OS-PHP_WSL-
 ## LINUX
 1) Please first run the specific install_script mentioned below with root right (sudo)
 2) `sh /tools/pan-os-php/set_alias_usage.sh` [run with the user you are planning to use PAN-OS-PHP]
-3) check what is mentioned [below](https://github.com/PaloAltoNetworks/pan-os-php/wiki/Installation#for-all-linux-os)
+3) check what is mentioned [below](https://github.com/PaloAltoNetworks/pan-os-php/wiki/Installation#for-all-linux-os) under **for all Linux OS:**
 
 ### Ubuntu 20 (php 7.4)
 use this script
