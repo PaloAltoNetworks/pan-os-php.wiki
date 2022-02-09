@@ -14,7 +14,7 @@ cd [go to the Folder you like to share with the Container]
 `docker pull swaschkut/pan-os-php-cli:latest`
 
 - Usage:
-`docker run -it swaschkut/pan-os-php-cli:latest php /tools/pan-os-php/utils/pan-os-php.php version`
+`docker run -it swaschkut/pan-os-php-cli:latest pan-os-php version`
 
 ## container with php-apache
 `docker pull swaschkut/pan-os-php-api:latest`
