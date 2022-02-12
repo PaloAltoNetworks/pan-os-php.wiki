@@ -14,6 +14,11 @@ cd [go to the Folder you like to share with the Container]
 - Usage:
 `docker run -it swaschkut/pan-os-php-cli:latest pan-os-php version`
 
+  - another example, where a local folder ${PWD} [current CLI directory], is shared with your container:
+
+  `docker run -v ${PWD}:/share -it swaschkut/pan-os-php-cli:latest pan-os-php type=device in=/share/panorama-10.0-merger.xml`
+
+
 ## container with php-apache
 
 - Usage:
