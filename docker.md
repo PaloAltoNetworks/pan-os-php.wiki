@@ -25,3 +25,21 @@ cd [go to the Folder you like to share with the Container]
 `docker run -d -p 8082:80 swaschkut/pan-os-php-api:latest`
 
 (now you can open an Webbrowser: http://localhost:8082/utils/develop/ui)
+
+
+## How to deploy PAN-OS-PHP with Docker
+
+```mermaid
+graph TD
+    A[Deploy PAN-OS-PHP] --> B
+    B[Install Docker Desktop] --> C{Which OS you are running}
+    C -->|MacOS| E1[all fine]
+    C -->|Windows| E2[Check your Docker Desktop installation]
+    E1 --> F1[docker run -v PLACEHOLDER:/share -it swaschkut/pan-os-php:latest]
+    E2 --> F2[docker run -v %CD%:/share -it swaschkut/pan-os-php:latest]
+    F1 --> G[Enjoy your day!]
+    F2 --> G[Enjoy your day!]
+```
+
+###MacOS
+PLACEHOLDER => ${PWD}
