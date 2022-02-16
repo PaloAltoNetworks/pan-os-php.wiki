@@ -6,8 +6,15 @@ cd [go to the Folder you like to share with the Container]
 - MacOS:
 `docker run -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
 
-- Windows:
-`docker run -v %CD%:/share -it swaschkut/pan-os-php:latest`
+- Windows CommandLine:
+`docker run -v "%CD%":/share -it swaschkut/pan-os-php:latest`
+
+or
+
+docker run -v "C:\[FULLPATH]":/share -it swaschkut/pan-os-php:latest
+
+- Windows PowerShell:
+`docker run -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
 
 ## container with php-cli
 
