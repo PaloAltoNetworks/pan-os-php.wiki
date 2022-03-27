@@ -9,3 +9,8 @@
    - in=api://[MGMT-IP]/running-config
    - in=api://[MGMT-IP]/merged-config
    - in=api://[MGMT-IP]/panorama-pushed-config
+
+
+
+- use Panorama as proxy to connect to FW:
+   - in=api://[FW-SERIAL]@[Panorama-MGMT-IP]
