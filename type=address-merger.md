@@ -42,4 +42,4 @@ To easily check and reduce duplicate address objects with e.g. same value, use t
 
 `pan-os-php type=rule in=mergedconfig.xml ruletype=security 'actions=exporttoexcel:file_merged.html,resolveaddresssummary|resolveservicesummary' location=any`
 
-the both created files: file_orig.html and file_merged.html contains details information for each security rule about destination and source resolution to the IP-Address behind Address and Adress-Group Objects
+the both created files: file_orig.html and file_merged.html contains detailed information for each security rule about destination and source resolution to the IP-Address behind Address and Adress-Group Objects
