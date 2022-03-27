@@ -3,7 +3,7 @@ Palo Alto Networks Panorama or FW config can grow big.
 To easily check and reduce duplicate address objects with e.g. same value, use this UTIL:
 
 
-`pan-os-php type=address-merger in=inputconfig.xml out=mergedconfig.xml dupalgorithm=sameaddress location=any allowmergingwithupperlevel | tee logfile.txt`
+`pan-os-php type=address-merger in=inputconfig.xml out=mergedconfig.xml dupalgorithm=sameaddress location=any allowmergingwithupperlevel exportCSV=merged_objects.html outputformatset=setcommands.txt | tee logfile.txt`
 
 `pan-os-php type=address-merger help`
  - DupAlgorithm=SameAddress | Identical | WhereUsed
@@ -19,6 +19,15 @@ To easily check and reduce duplicate address objects with e.g. same value, use t
 
 - allowmergingwithupperlevel
    - this argument allows the script to check the full DeviceGroup-Hierarchy UP and Down (parentDGs and childDGs) if there are Address Objects available, which can be merged based on the picked "DupAlgorithm"
+
+- exportCSV=merged_objects.html
+   - this file can be opened with EXCEL or any WebBrowser
+   - the content, is the object value, the kept object name and all removed objects
+
+- outputformatset=setcommands.txt
+   - all changes done during the merger part are listed in PAN-OS set commands syntax
+   - with this it is possible to prepare a Change Request and put in the expected commands you will during the Change
+   - please 
 
 - | tee logfile.txt
    - very helpful if detailed log information must be stored about what the script changed
