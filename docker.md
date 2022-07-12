@@ -4,20 +4,20 @@ classical usage of PAN-OS-PHP. Bash access, run UTIL scripts on CLI
 
 cd [go to the Folder you like to share with the Container]
 - MacOS Terminal:
-`docker run --name panosphp-api --rm -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
+`docker run --name panosphp --rm -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
 
 
 - Windows PowerShell:
-`docker run --name panosphp-api --rm -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
+`docker run --name panosphp --rm -v ${PWD}:/share -it swaschkut/pan-os-php:latest`
 
 ## container with php-cli
 
 - Usage:
-`docker run --name panosphp-api --rm -it swaschkut/pan-os-php-cli:latest pan-os-php version`
+`docker run --name panosphp --rm -it swaschkut/pan-os-php-cli:latest pan-os-php version`
 
   - another example, where a local folder ${PWD} [current CLI directory], is shared with your container:
 
-  `docker run --name panosphp-api --rm -v ${PWD}:/share -it swaschkut/pan-os-php-cli:latest pan-os-php type=device in=/share/panorama-10.0-merger.xml`
+  `docker run --name panosphp-cli --rm -v ${PWD}:/share -it swaschkut/pan-os-php-cli:latest pan-os-php type=device in=/share/panorama-10.0-merger.xml`
 
 
 ## container with php-apache
