@@ -21,8 +21,12 @@ the diff utility is available for a long time, and can also produce pan-os set c
 `pan-os-php type=diff file1=original.xml file2=changed.xml "filter=/config/devices/entry[@name='localhost.localdomain']/device-group/entry[@name='DG-name']/pre-rules"`
 
 
+**4. compare two DeviceGroups from same file:**
 
-**4. combine include / exclude and multiple other parts into a JSON file**
+`pan-os-php type=diff file1=diff.xml "filter=/config/devices/entry[@name='localhost.localdomain']/device-group/entry[@name='$$name$$']/pre-rules" name1=testDG name2=testDG1`
+
+
+**5. combine include / exclude and multiple other parts into a JSON file**
 
 **what is new:**
 `pan-os-php type=diff file1=orig.xml file2=new.xml filter=file.json`
