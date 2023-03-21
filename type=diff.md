@@ -2,8 +2,27 @@
 
 the diff utility is available for a long time, and can also produce pan-os set commands to implement the changes from your offline config files to your production.
 
+
+
+**1. compare full config**
+
 `pan-os-php type=diff file1=original.xml file2=changed.xml outputformatset=setcommands.txt`
 
+
+
+**2. compare running and candidate config via PAN-OS XML API**
+
+`pan-os-php type=diff in=api://MGMT-IP`
+
+
+
+**3. compare specific xPATH:**
+
+`pan-os-php type=diff file1=original.xml file2=changed.xml "filter=/config/devices/entry[@name='localhost.localdomain']/device-group/entry[@name='DG-name']/pre-rules"`
+
+
+
+**4. combine include / exclude and multiple other parts into a JSON file**
 
 **what is new:**
 `pan-os-php type=diff file1=orig.xml file2=new.xml filter=file.json`
