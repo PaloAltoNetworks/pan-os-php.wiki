@@ -44,3 +44,16 @@ only available with 'actions=display'
 
 partial config extraction
 - pan-os-php type=upload in=sase-api://{{tsg_id}} out=cloudmangement.xml
+
+
+
+***
+
+
+***
+
+**PRE-ALPHA**
+
+- pan-os-php type=address-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=adr-merger.html projectfolder=/share
+- pan-os-php type=service-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=srv-merger.html projectfolder=/share
+- pan-os-php type=tag-merger in=sase-api://{{tsg_id}} location=any allowmergingwithupperlevel exportcsv=tag-merger.html projectfolder=/share
