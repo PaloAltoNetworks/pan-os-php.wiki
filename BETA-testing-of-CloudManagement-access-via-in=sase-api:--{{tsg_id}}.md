@@ -9,8 +9,23 @@ The actual BETA developed code base is available via:
 
 **docker run  --name panosphp --rm -v ${PWD}:/share -it swaschkut/pan-os-php:develop**
 
+***
+for the CloudManagement connection you need a SASE API Service Account,
+Check here how to create one:
+
+https://github.com/PaloAltoNetworks/pan-os-php/wiki/in=sase-api:--%7B%7BTSG_ID%7D%7D---how-to-get-Prisma-SASE-API-Service-Account-credentials
+
+possible ways to add this Service Account to PAN-OS-PHP:
+- pan-os-php type=key-manager add=tsg_id{{TSG_ID}} 'apikey={{CLIENT_ID}}%{{CLIENT_SECRET}}'
+
+`character '%' must be used as separator between client_id and client_secret`
 
 
+
+or use any of the available UTIL:
+- pan-os-php type=address in=sase-api://{{tsg_id}}
+
+`there is a client_id / client_secret prompt implemented`
 ***
 
 Right now the following PAN-OS-PHP util types are implemented:
