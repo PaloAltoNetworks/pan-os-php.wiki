@@ -14,8 +14,8 @@ https://docs.paloaltonetworks.com/common-services/identity-and-access-access-man
 some Palo Alto Networks documentation about Strata Cloud Manager:
 
 
-**Cloud Management for NGFWs:**
+**Strata Cloud Manager for NGFWs:**
 https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/cloud-management/cloud-management-for-ngfws.pdf
 
-**Cloud Management platform guide:**
+**Strata Cloud Manager platform guide:**
 https://docs.paloaltonetworks.com/content/dam/techdocs/en_US/pdf/cloud-management/cloud-management-guide.pdf (edited) 
