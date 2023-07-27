@@ -34,12 +34,7 @@ To easily check and reduce duplicate address objects with e.g. same value, use t
 
 
 ### if more validation on the Rule part is needed:
-- run the following command before "address-merger"
+- run the following command to compare rule behaviour before and after the merge task:
 
-`pan-os-php type=rule in= inputconfig.xml ruletype=security 'actions=exporttoexcel:file_orig.html,resolveaddresssummary|resolveservicesummary' location=any`
 
-- and run it after the above **pan-os-php type=address-merger** script run
-
-`pan-os-php type=rule in=mergedconfig.xml ruletype=security 'actions=exporttoexcel:file_merged.html,resolveaddresssummary|resolveservicesummary' location=any`
-
-the both created files: file_orig.html and file_merged.html contains detailed information for each security rule about destination and source resolution to the IP-Address behind Address and Adress-Group Objects
+`pan-os-php type=rule-compare file1=inputconfig.xml file2=mergedconfig.xml`
