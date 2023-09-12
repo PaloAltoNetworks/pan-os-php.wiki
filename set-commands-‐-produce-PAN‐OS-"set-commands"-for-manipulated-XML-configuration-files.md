@@ -18,5 +18,6 @@ There are two ways to upload these "set commands" to your Palo Alto Networks Pan
 * [copy & past all set commands from the set-commands.txt file from above]
 
 //second option is right now under BUG validation
+
 2. safe mode to upload set commands via script including error response
 * `pan-os-php type=ssh-connector in={USER}@{MGMT-IP} setcommand-file=set-commands.txt setcommand-maxlinecount=300 out=ssh-connector_log.txt timeout=5`
