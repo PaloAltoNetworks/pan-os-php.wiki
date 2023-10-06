@@ -25,3 +25,8 @@ additional output flags, to not only display xpath:
 * **display-xmlnode** - print XML content found on xPath
 * **display-nameattribute** - print all <entry> nodes, but only what is listed in xml attribute "name=XYZ"
 * **display-fullxpath** - template related xPath are per default shorted, to display full, use this argument
+
+
+default situation:
+- actions=display
+- possible actions=remove => to remove filtered XMLnode
