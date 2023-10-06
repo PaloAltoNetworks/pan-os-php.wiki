@@ -19,6 +19,8 @@ possible filters:
 
 * **'filter-nameattribute=Palo Alto Networks Sinkhole'**
 
+* **'filter-test=panw-auth-portal-exclude-list'**
+
 additional output flags, to not only display xpath:
 * **display-xmlnode** - print XML content found on xPath
 * **display-nameattribute** - print all <entry> nodes, but only what is listed in xml attribute "name=XYZ"
