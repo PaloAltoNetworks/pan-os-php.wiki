@@ -6,13 +6,11 @@ https://github.com/PaloAltoNetworks/pan-os-php/wiki/docker#container-running-wit
 ## Mac-OS
 (install script is under development)
 
-https://github.com/PaloAltoNetworks/pan-os-php/blob/main/Install_PAN-OS-PHP.pdf
 
 
 ## Windows WSL
 (install script is planned)
 
-https://github.com/PaloAltoNetworks/pan-os-php/blob/main/Install_PAN-OS-PHP_WSL-V2.pdf
 
 
 ## LINUX
