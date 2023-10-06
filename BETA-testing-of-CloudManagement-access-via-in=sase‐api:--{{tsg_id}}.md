@@ -13,7 +13,7 @@ The actual BETA developed code base is available via:
 for the CloudManagement connection you need a SASE API Service Account,
 Check here how to create one:
 
-https://github.com/PaloAltoNetworks/pan-os-php/wiki/in=sase-api:--%7B%7BTSG_ID%7D%7D---how-to-get-Prisma-SASE-API-Service-Account-credentials
+https://github.com/PaloAltoNetworks/pan-os-php/wiki/in=sase%E2%80%90api:--%7B%7BTSG_ID%7D%7D---how-to-get-Prisma-SASE-API-Service-Account-credentials
 
 possible ways to add this Service Account to PAN-OS-PHP:
 - pan-os-php type=key-manager add=tsg_id{{TSG_ID}} 'apikey={{CLIENT_ID}}%{{CLIENT_SECRET}}'
