@@ -57,5 +57,3 @@ Manipulate:
 
 ## pan-os-php Windows package
 This package is outdated, and will be shortly replaced by the Windows WSL version above
-
-https://github.com/PaloAltoNetworks/pan-os-php/blob/main/Install_PAN-OS-PHP.pdf
