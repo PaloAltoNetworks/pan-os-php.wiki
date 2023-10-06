@@ -1,6 +1,6 @@
 The recommendation for PAN-OS-PHP running on all Operating Systems is to use a Docker Container:
 
-https://github.com/PaloAltoNetworks/pan-os-php/wiki/docker#container-running-with-ubuntu-2004-classical-usage
+https://github.com/PaloAltoNetworks/pan-os-php/wiki/docker#container-running-with-ubuntu-LTE-classical-usage
 
 
 ## Mac-OS
