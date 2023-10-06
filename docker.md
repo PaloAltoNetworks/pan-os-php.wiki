@@ -1,4 +1,4 @@
-## container running with ubuntu 20.04 (classical usage)
+## container running with ubuntu LTE (classical usage)
 
 classical usage of PAN-OS-PHP. Bash access, run UTIL scripts on CLI
 
